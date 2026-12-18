@@ -1,6 +1,5 @@
 # 💫 About Me:
-AI Automation Developer | Computer Systems Engineering<br>Building AI agents, intelligent automation, and reliable software with Python.<br>Exploring AI, and system engineering. 
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Futura&weight=500&size=30&pause=1500&color=5B62FF&center=true&vCenter=true&width=1500&height=40&lines=AI+Automation+Developer+%7C+Computer+Systems+Engineering;Building+AI+agents%2C+intelligent+automation%2C+and+reliable+software+with+Python.;Exploring+AI%2C+cybersecurity%2C+and+system+engineering.+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/marwann.333) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/marwanm086) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:eng.marwan.mohamed333@gmail.com) 
