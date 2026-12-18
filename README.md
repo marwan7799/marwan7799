@@ -14,6 +14,12 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwan7799/marwan7799/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan7799/marwan7799/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/marwan7799/marwan7799/output/github-snake.svg" />
+</picture>
+
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=marwan7799&limit=5&theme=transparent&combine_all_yearly_contributions=true)
 
